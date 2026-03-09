@@ -1,0 +1,133 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Schedule</title>
+    <script src="https://cdn.tailwindcss.com"></script></script>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #ffffff;
+            color: #333333;
+        }
+        .bg-enrolled {
+            background-color: #d4edda;
+        }
+        .bg-header {
+            background-color: #f0f0f0;
+        }
+        .border-table {
+            border-color: #dcdcdc;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8 min-h-screen">
+
+    <div class="max-w-[1200px] mx-auto">
+        
+        <!-- Header Section -->
+        <div class="flex flex-col w-full mb-6">
+            <!-- Logo -->
+            <div class="mb-4">
+                <img src="https://placehold.co/280x65/ffffff/003366?text=Tarrant+County+College%0ASUCCESS+WITHIN+REACH.&font=roboto" alt="Tarrant County College Logo with Star Graphic" class="h-16 object-contain object-left">
+            </div>
+            
+            <!-- Student Name -->
+            <div class="text-center w-full -mt-2 mb-10">
+                <h1 class="text-[22px] text-[#444444]">Maya Suarez (2565115)</h1>
+            </div>
+        </div>
+
+        <!-- Info Bar -->
+        <div class="flex flex-col md:flex-row justify-between items-end mb-1">
+            <div class="font-bold text-[#333333] text-base">2025 Fall</div>
+            <div class="text-[15px] text-[#333333] flex gap-4">
+                <span><span class="font-bold">Planned:</span> 0 Credits</span>
+                <span><span class="font-bold">Enrolled:</span> 9 Credits</span>
+                <span><span class="font-bold">Waitlisted:</span> 0 Credits</span>
+            </div>
+        </div>
+
+        <!-- Schedule Details Title -->
+        <div class="text-[17px] text-[#333333] mb-3">Schedule Details</div>
+
+        <!-- Schedule Table -->
+        <div class="w-full border border-table overflow-hidden">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-header border-b border-table text-[15px] text-[#555555]">
+                        <th class="font-normal py-3 px-4 border-r border-table w-[16%]">Status</th>
+                        <th class="font-normal py-3 px-4 border-r border-table w-[28%]">Course Title</th>
+                        <th class="font-normal py-3 px-4 border-r border-table w-[10%]">Credits</th>
+                        <th class="font-normal py-3 px-4 border-r border-table w-[20%]">Time</th>
+                        <th class="font-normal py-3 px-4 border-r border-table w-[14%]">Location</th>
+                        <th class="font-normal py-3 px-4 w-[12%]">Instructor</th>
+                    </tr>
+                </thead>
+                <tbody class="text-[14px] text-[#333333]">
+                    
+                    <!-- Row 1 -->
+                    <tr class="border-b border-table">
+                        <td class="py-4 px-4 bg-enrolled font-bold border-r border-table align-top">Enrolled</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">CNBT-1302-10002:</div>
+                            <div>Mechanic/Plumb/Electric</div>
+                            <div>Sys I</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">3 Credits</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">TTh 12:30 PM - 1:50 PM</div>
+                            <div>8/25/2025 - 12/17/2025</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">SO SETC, 1307</td>
+                        <td class="py-4 px-4 align-top">Quashie, S</td>
+                    </tr>
+
+                    <!-- Row 2 -->
+                    <tr class="border-b border-table">
+                        <td class="py-4 px-4 bg-enrolled font-bold border-r border-table align-top">Enrolled</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">CNBT-2266-10001:</div>
+                            <div>Practicum-</div>
+                            <div>Construct/Engr Tech</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">2 Credits</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">TBD</div>
+                            <div>8/25/2025 - 12/17/2025</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">TBD, TBD</td>
+                        <td class="py-4 px-4 align-top">Thomas, K</td>
+                    </tr>
+
+                    <!-- Row 3 -->
+                    <tr>
+                        <td class="py-4 px-4 bg-enrolled font-bold border-r border-table align-top">Enrolled</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">COSC-1436-20003:</div>
+                            <div>Programming</div>
+                            <div>Fundamentals I</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">4 Credits</td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">MW 7:30 PM - 8:50 PM</div>
+                            <div class="mb-3">8/25/2025 - 12/17/2025</div>
+                            <div class="mb-1">MW 8:50 PM - 9:45 PM</div>
+                            <div>8/25/2025 - 12/17/2025</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">
+                            <div class="mb-1">NE NTAB, 1115</div>
+                            <div>NE NTAB, 1115</div>
+                        </td>
+                        <td class="py-4 px-4 align-top">Wittrock, S</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>

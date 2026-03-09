@@ -1,0 +1,220 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTCCTrack - User Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <style>
+        body {
+            background-color: #e2e4e3;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #000000;
+        }
+        .header-bg { background-color: #001a3b; }
+        .tcc-green { color: #8cc63f; }
+        .subheader-bg { background-color: #f4f5f7; }
+        .link-blue { color: #0056b3; }
+        .alert-bg { background-color: #d4b012; }
+        .alert-border { border-color: #b5960f; }
+        .alert-link { color: #005b5b; }
+        .info-blue { background-color: #1d70b8; }
+        .info-text-blue { color: #1d70b8; }
+        .info-border { border-color: #1d70b8; }
+        .info-light-bg { background-color: #eef4f8; }
+        .table-border { border-color: #a0a0a0; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="header-bg text-white flex justify-between items-center px-4 py-2">
+        <div class="text-2xl font-bold tracking-tight flex items-center">
+            <span>My</span><span class="tcc-green">TCC</span><span>Track</span>
+        </div>
+        <div class="flex items-center h-full">
+            <a href="#" class="px-4 border-l border-gray-500 hover:text-gray-300 h-full flex items-center py-1"><i class="far fa-user text-lg"></i></a>
+            <a href="#" class="px-4 border-l border-gray-500 hover:text-gray-300 h-full flex items-center py-1"><i class="fas fa-sign-out-alt text-lg"></i></a>
+            <a href="#" class="px-4 border-l border-gray-500 hover:text-gray-300 h-full flex items-center py-1"><i class="far fa-question-circle text-lg"></i></a>
+        </div>
+    </header>
+
+    <!-- Subheader -->
+    <div class="subheader-bg px-4 py-2 flex justify-between items-center text-sm border-b border-gray-300">
+        <div>
+            <a href="#" class="link-blue font-semibold hover:underline">User Options</a>
+            <span class="mx-1 text-gray-500">·</span>
+            <span class="link-blue">User Profile</span>
+        </div>
+        <div class="text-gray-800">Sunday, December 14, 2025</div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto pb-12">
+
+        <!-- Alert Banner -->
+        <div class="mx-4 mt-4 alert-bg border alert-border flex text-sm shadow-sm">
+            <div class="w-16 flex-shrink-0 flex items-center justify-center border-r alert-border">
+                <svg class="w-8 h-8 text-transparent stroke-black stroke-1" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                </svg>
+            </div>
+            <div class="p-3 text-black leading-snug">
+                <p><strong>Need help registering for classes?</strong> Visit the <a href="#" class="alert-link font-bold underline">How to Register for Classes guide</a>.</p>
+                <p><strong>Need help finding term start and end dates?</strong> Visit our <a href="#" class="alert-link font-bold underline">Academic Calendar</a>.</p>
+                <p><strong>To pay in full or setup a payment plan, click <a href="#" class="alert-link font-bold underline">Pay Now</a>.</strong> This does not apply to registrations completed using <a href="#" class="alert-link font-bold underline">Instant<br>Enrollment</a>.</p>
+            </div>
+        </div>
+
+        <!-- About You Section -->
+        <div class="px-4 py-6">
+            <h1 class="text-xl font-semibold mb-6 text-gray-900">About You</h1>
+            
+            <div class="flex mb-8">
+                <div class="mr-8 flex flex-col items-center w-32">
+                    <div class="w-20 h-20 rounded-full bg-gray-300 flex items-center justify-center mb-2 overflow-hidden border border-gray-400">
+                        <svg class="w-16 h-16 text-gray-500 mt-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 9a3 3 0 100-6 3 3 0 000 6zm-7 9a7 7 0 1114 0H3z" clip-rule="evenodd"></path></svg>
+                    </div>
+                    <div class="font-bold text-gray-900 text-base">Chloe Bennett</div>
+                    <div class="text-xs text-gray-700 mt-1">Colleague ID: 2565115</div>
+                </div>
+                
+                <div class="flex flex-col pt-2">
+                    <div class="text-sm text-gray-900 mb-1">
+                        <span class="text-xs text-gray-700">Date of Birth:</span> 9/1/2/1999
+                    </div>
+                    <div class="mb-4">
+                        <i class="far fa-envelope text-gray-700 text-lg"></i>
+                    </div>
+                    <div class="text-xs text-gray-700 leading-tight">
+                        Chosen<br>Name:<br>Gender<br>Identity:
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-sm text-gray-900 space-y-5 leading-relaxed pr-4">
+                <p class="italic">Address changes may result in a reclassification of residency status, affecting <a href="#" class="link-blue underline">Tuition Rates</a>.</p>
+                
+                <p>To ensure your address is properly formatted please use the USPS Address Verification page, <a href="#" class="link-blue underline">Address Verification Lookup</a>.</p>
+                
+                <p>If you are seeking reclassification of residency from "Out-of-State" or "Out-of-District" to "In-District," please complete and submit the Residency Questionnaire to your campus Admissions & Registrar office. Documentation may be requested after submission.</p>
+                
+                <p>Please note a PO Box or other mail handling facility cannot be used to determine residence status.</p>
+                
+                <p>If the country is USA - leave the country check box unchecked.</p>
+                
+                <p>Also, Tarrant County College would like to communicate with you via text on a limited basis. These texts would be aimed at making you aware of important information regarding your account, financial aid/scholarship information, or to make you aware of items requiring your attention. Text messaging will be limited to students residing in the USA. If you choose to allow automatic text messages, please provide a number at which you wish to receive messages using the TXT-Text Opt-In Phone Type. You may change your text opt-it preference at any time by removing the TXT phone type and number.</p>
+                
+                <p>Please Note: TCCD e-mail addresses ending with tccd.edu or my.tccd.edu are managed by the system and cannot be changed.</p>
+            </div>
+        </div>
+
+        <!-- Addresses Section -->
+        <div class="px-4 pb-6">
+            <h2 class="text-lg font-semibold mb-3 text-gray-900">Addresses</h2>
+            
+            <div class="flex border info-border rounded-sm mb-4 shadow-sm">
+                <div class="info-blue w-12 flex-shrink-0 flex items-center justify-center">
+                    <i class="fas fa-info-circle text-white text-xl"></i>
+                </div>
+                <div class="info-light-bg flex-1 p-4 flex justify-between items-center">
+                    <div>
+                        <div class="font-bold info-text-blue text-sm mb-0.5">Last Confirmed On: 7/18/2025</div>
+                        <div class="info-text-blue text-sm font-semibold">Click to confirm that the address(es) below is accurate as of today.</div>
+                    </div>
+                    <button class="border info-border info-text-blue px-6 py-1.5 rounded-full text-sm font-semibold hover:bg-blue-50 transition-colors bg-transparent">Confirm</button>
+                </div>
+            </div>
+
+            <button class="border info-border info-text-blue px-4 py-1.5 rounded-full text-sm font-semibold mb-4 flex items-center gap-2 hover:bg-blue-50 transition-colors bg-transparent">
+                <i class="fas fa-plus"></i> Add New Address
+            </button>
+
+            <div class="w-full text-sm text-left mt-2">
+                <div class="grid grid-cols-12 gap-4 border-b-2 table-border pb-2 mb-2 font-semibold text-gray-800">
+                    <div class="col-span-6">Address</div>
+                    <div class="col-span-3">Type</div>
+                    <div class="col-span-1 text-center">Preferred</div>
+                    <div class="col-span-2 text-center">Remove or Edit</div>
+                </div>
+                <div class="grid grid-cols-12 gap-4 items-center py-3 border-b table-border text-gray-900">
+                    <div class="col-span-6">150 N Michigan Ave Fl 31, Chicago, IL 60601-0001</div>
+                    <div class="col-span-3">Home/Permanent</div>
+                    <div class="col-span-1 text-center"><i class="fas fa-check text-green-700 text-lg"></i></div>
+                    <div class="col-span-2 text-center"><i class="fas fa-pencil-alt info-text-blue text-lg cursor-pointer"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Email Addresses Section -->
+        <div class="px-4 pb-6">
+            <h2 class="text-lg font-semibold mb-3 text-gray-900">Email Addresses</h2>
+            
+            <div class="flex border info-border rounded-sm mb-4 shadow-sm">
+                <div class="info-blue w-12 flex-shrink-0 flex items-center justify-center">
+                    <i class="fas fa-info-circle text-white text-xl"></i>
+                </div>
+                <div class="info-light-bg flex-1 p-4 flex justify-between items-center">
+                    <div>
+                        <div class="font-bold info-text-blue text-sm mb-0.5">Last Confirmed On: 7/18/2025</div>
+                        <div class="info-text-blue text-sm font-semibold">Click to confirm that the email(s) below is accurate as of today.</div>
+                    </div>
+                    <button class="border info-border info-text-blue px-6 py-1.5 rounded-full text-sm font-semibold hover:bg-blue-50 transition-colors bg-transparent">Confirm</button>
+                </div>
+            </div>
+
+            <div class="w-full text-sm text-left mt-6">
+                <div class="grid grid-cols-12 gap-4 border-b-2 table-border pb-2 mb-2 font-semibold text-gray-800">
+                    <div class="col-span-6">Email</div>
+                    <div class="col-span-3">Type</div>
+                    <div class="col-span-1 text-center">Preferred</div>
+                    <div class="col-span-2 text-center">Remove or Edit</div>
+                </div>
+                <div class="grid grid-cols-12 gap-4 items-center py-3 border-b table-border text-gray-900">
+                    <div class="col-span-6"></div>
+                    <div class="col-span-3"></div>
+                    <div class="col-span-1 text-center"></div>
+                    <div class="col-span-2 text-center"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Phone Numbers Section -->
+        <div class="px-4 pb-8">
+            <h2 class="text-lg font-semibold mb-3 text-gray-900">Phone Numbers</h2>
+            
+            <div class="flex border info-border rounded-sm mb-4 shadow-sm">
+                <div class="info-blue w-12 flex-shrink-0 flex items-center justify-center">
+                    <i class="fas fa-info-circle text-white text-xl"></i>
+                </div>
+                <div class="info-light-bg flex-1 p-4 flex justify-between items-center">
+                    <div>
+                        <div class="font-bold info-text-blue text-sm mb-0.5">Last Confirmed On: 7/18/2025</div>
+                        <div class="info-text-blue text-sm font-semibold">Click to confirm that the phone(s) below is accurate as of today.</div>
+                    </div>
+                    <button class="border info-border info-text-blue px-6 py-1.5 rounded-full text-sm font-semibold hover:bg-blue-50 transition-colors bg-transparent">Confirm</button>
+                </div>
+            </div>
+
+            <button class="border info-border info-text-blue px-4 py-1.5 rounded-full text-sm font-semibold mb-4 flex items-center gap-2 hover:bg-blue-50 transition-colors bg-transparent">
+                <i class="fas fa-plus"></i> Add New Phone
+            </button>
+
+            <div class="w-full text-sm text-left mt-2">
+                <div class="grid grid-cols-12 gap-4 border-b-2 table-border pb-2 mb-2 font-semibold text-gray-800">
+                    <div class="col-span-6">Phone Number</div>
+                    <div class="col-span-4">Type</div>
+                    <div class="col-span-2 text-center">Remove or Edit</div>
+                </div>
+                <div class="grid grid-cols-12 gap-4 items-center py-3 border-b table-border text-gray-900">
+                    <div class="col-span-6"></div>
+                    <div class="col-span-4"></div>
+                    <div class="col-span-2 text-center"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
